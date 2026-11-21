@@ -1,0 +1,44 @@
+{
+  "rows": 4,
+  "steps": 4,
+  "samples": 4,
+  "official_score": null,
+  "records": [
+    {
+      "step": 1,
+      "mean_reward": 0.5058333277702332,
+      "valid_rate": 1.0,
+      "loss": 0.0058720409870147705,
+      "grad_norm": 0.12204674631357193,
+      "trainable_abs_sum": 2043.53759765625,
+      "seconds": 35.362936194986105
+    },
+    {
+      "step": 2,
+      "mean_reward": 0.29999998211860657,
+      "valid_rate": 1.0,
+      "loss": 0.003007948398590088,
+      "grad_norm": 0.09761245548725128,
+      "trainable_abs_sum": 2044.5,
+      "seconds": 69.22285582497716
+    },
+    {
+      "step": 3,
+      "mean_reward": 0.11916665732860565,
+      "valid_rate": 1.0,
+      "loss": 0.003198288381099701,
+      "grad_norm": 0.1205146312713623,
+      "trainable_abs_sum": 2045.1917724609375,
+      "seconds": 103.22423746436834
+    },
+    {
+      "step": 4,
+      "mean_reward": 0.18458333611488342,
+      "valid_rate": 1.0,
+      "loss": -0.010214626789093018,
+      "grad_norm": 0.13083481788635254,
+      "trainable_abs_sum": 2045.818115234375,
+      "seconds": 137.18287974782288
+    }
+  ]
+}

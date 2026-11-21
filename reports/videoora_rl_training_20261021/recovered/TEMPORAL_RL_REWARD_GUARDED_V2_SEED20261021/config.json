@@ -1,0 +1,14 @@
+{
+  "package_root": "/root/autodl-tmp/videoora42_clone/package/extracted/videoora_42_48",
+  "model": "/root/autodl-tmp/videoora42_clone/models/compact",
+  "manifest": "/root/autodl-tmp/videoora42_clone/data/manual/train.jsonl",
+  "context_dir": "/root/autodl-tmp/videoora42_clone/data/manual/context",
+  "out": "/root/autodl-tmp/videoora42_clone/experiments/TEMPORAL_RL_REWARD_GUARDED_V2_SEED20261021",
+  "rows": 96,
+  "steps": 96,
+  "samples": 8,
+  "seed": 20261021,
+  "lr": 5e-06,
+  "kl_coef": 0.05,
+  "ce_coef": 0.25
+}

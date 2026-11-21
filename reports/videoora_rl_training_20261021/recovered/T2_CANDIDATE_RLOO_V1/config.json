@@ -1,0 +1,17 @@
+{
+  "phase": "rloo",
+  "package_root": "/root/autodl-tmp/videoora42_clone/repro/portrait_fix_20261021",
+  "model": "/root/autodl-tmp/videoora42_clone/models/compact",
+  "cache": "/root/autodl-tmp/videoora42_clone/experiments/T0_TRAIN_CANDIDATE_CACHE_V1/train.json",
+  "out": "/root/autodl-tmp/videoora42_clone/experiments/T2_CANDIDATE_RLOO_V1",
+  "init_adapter": "/root/autodl-tmp/videoora42_clone/experiments/T1_CANDIDATE_PAIRWISE_V1/adapter",
+  "steps": 300,
+  "rank": 4,
+  "lr": 2e-06,
+  "kl_coef": 0.02,
+  "anchor_coef": 0.1,
+  "temperature": 0.05,
+  "samples": 8,
+  "min_gain": 1e-06,
+  "seed": 20261021
+}

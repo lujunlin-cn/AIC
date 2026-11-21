@@ -1,0 +1,26 @@
+{
+  "status": "continue",
+  "flags": [],
+  "steps": 96,
+  "reward": {
+    "first_median": 0.11819033267841089,
+    "last": 0.49379166666666663,
+    "delta_last_first": 0.37560133398825574,
+    "min": -0.08499999999999999,
+    "max": 0.6873958333333333
+  },
+  "gradient": {
+    "reference_median": 0.33538123965263367,
+    "last": 0.3703954517841339,
+    "last_over_reference": 1.1044012246116262
+  },
+  "parameter_update": {
+    "last": 0.0006232126021289284,
+    "max": 0.0007073848071388221
+  },
+  "valid_rate_last": 1.0,
+  "kl_last": -0.029217813163995743,
+  "output_mode_max_recent": 0.25,
+  "output_unique_min_recent": 0.75,
+  "control_action": "continue"
+}

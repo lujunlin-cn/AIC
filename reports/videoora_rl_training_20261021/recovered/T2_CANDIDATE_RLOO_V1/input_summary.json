@@ -1,0 +1,8 @@
+{
+  "cache": "/root/autodl-tmp/videoora42_clone/experiments/T0_TRAIN_CANDIDATE_CACHE_V1/train.json",
+  "cache_protocol": "T0_DEV_FULL_CANDIDATE_HEADROOM_V1",
+  "rows": 406,
+  "source_groups": 114,
+  "preference_rows": 394,
+  "official_score": null
+}

@@ -1,0 +1,34 @@
+{
+  "arm": "a",
+  "geometry": "original-image maximum-feasible-window IoU",
+  "summary": {
+    "a:default": {
+      "sources": 200,
+      "frames": 1200,
+      "source_macro_iou": 0.6074524593066236
+    },
+    "a:new_a": {
+      "sources": 200,
+      "frames": 1200,
+      "source_macro_iou": 0.6272360697725443
+    }
+  },
+  "raw_sha256": "a3f055f311c75b11f101ce604b639ad0fb9ec3a4184c70b5fb3bc1361a4a2937",
+  "labels_sha256": "f43a7eaf7613a9fef298ac4a819df1db46fc7df2a03cce699a5c6315f18fbe87",
+  "official_score": null,
+  "paired": {
+    "baseline": "a:default",
+    "candidate": "a:new_a",
+    "sources": 200,
+    "mean_delta": 0.01978361046592051,
+    "ci95": [
+      0.007743148539086498,
+      0.032583969526256064
+    ],
+    "improved_sources": 112,
+    "regressed_sources": 87,
+    "unchanged_sources": 1,
+    "bootstrap_iterations": 10000,
+    "bootstrap_seed": 20261023
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "score_source": "Participant-reported official scores recorded in the project log",
+  "october_426_video_evaluation": {
+    "baseline_full_pipeline_score": 42.49,
+    "retrained_adapters_and_crop_policy_score": 42.74,
+    "video_count": 426
+  },
+  "november_890_video_evaluation": {
+    "baseline_full_pipeline_score": 44.65,
+    "pts_aligned_temporal_proposals_score": 44.85,
+    "human_preference_prompting_score": 45.29,
+    "minimum_bayes_risk_selection_score": 45.66,
+    "audiovisual_candidate_selection_score": 46.0,
+    "difference_from_baseline": 1.35,
+    "video_count": 890,
+    "selected_frames": 307171,
+    "inference_parameters_and_buffers": 8997838232,
+    "zip_sha256": "aff8cbdd0f53c3fe2182dbf61e6612a1e898306e8ec605a439ba121d2dd793ef",
+    "predictions_sha256": "4b43409892fd16d65b7b61fa010eb3343c1af78f8e7268bb09ae811a5402f3fd"
+  }
+}

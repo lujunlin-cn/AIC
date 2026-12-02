@@ -1,0 +1,34 @@
+{
+  "arm": "b",
+  "geometry": "original-image maximum-feasible-window IoU",
+  "summary": {
+    "b:other_geometry": {
+      "sources": 200,
+      "frames": 2000,
+      "source_macro_iou": 0.46059146334906115
+    },
+    "b:new_b": {
+      "sources": 200,
+      "frames": 2000,
+      "source_macro_iou": 0.5861337377851757
+    }
+  },
+  "raw_sha256": "21bf6d4e31f055e9c2d72a5f2e642991620481f5d1ae42dcc488347436802db2",
+  "labels_sha256": "51f390f5496018b8dbe7ad525b75fb2f991ad899bfd79b90db5fb79feecc168d",
+  "official_score": null,
+  "paired": {
+    "baseline": "b:other_geometry",
+    "candidate": "b:new_b",
+    "sources": 200,
+    "mean_delta": 0.12554227443611451,
+    "ci95": [
+      0.10570167450867632,
+      0.14589013031815032
+    ],
+    "improved_sources": 168,
+    "regressed_sources": 32,
+    "unchanged_sources": 0,
+    "bootstrap_iterations": 10000,
+    "bootstrap_seed": 20261023
+  }
+}
